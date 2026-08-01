@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+
+  --color-background: #0a0d0a;
+  --color-foreground: #e8f5e9;
+
+  --color-card: #111811;
+  --color-card-foreground: #e8f5e9;
+
+  --color-primary: #84cc16;
+  --color-primary-foreground: #0a0d0a;
+
+  --color-secondary: #1a2a1a;
+  --color-secondary-foreground: #e8f5e9;
+
+  --color-accent: #f59e0b;
+  --color-accent-foreground: #0a0d0a;
+
+  --color-muted: #1e291e;
+  --color-muted-foreground: #86a786;
+
+  --color-border: #1f2e1f;
+  --color-input: #1a2a1a;
+
+  --color-destructive: #ef4444;
+
+  --radius: 0.5rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111811;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3e2a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #84cc16;
+}
+
+/* Neon glow utility */
+.glow-green {
+  box-shadow: 0 0 12px rgba(132, 204, 22, 0.35);
+}
+.glow-gold {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.35);
+}
+
+/* Live ticker animation */
+@keyframes ticker {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+.ticker-animate {
+  animation: ticker 30s linear infinite;
+}
+
+/* Pulse dot */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.pulse-dot {
+  animation: pulse-dot 1.5s ease-in-out infinite;
+}
