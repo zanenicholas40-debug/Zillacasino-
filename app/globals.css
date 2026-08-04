@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
+  --color-background: #ffffff;
+  --color-foreground: #18181b;
+  --color-muted-foreground: #52525b;
+  --color-primary: #2563eb;
+  --color-primary-foreground: #ffffff;
+  --color-code: #18181b;
+  --color-code-foreground: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+}
